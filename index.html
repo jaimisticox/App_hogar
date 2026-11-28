@@ -10,8 +10,8 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="App Hogar">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" href="icons/favicon.png">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="iconos-app-hogar/icons/favicon.png">
+<link rel="apple-touch-icon" href="iconos-app-hogar/icons/apple-touch-icon.png">
 <script>
   /* ================================================================
      ENLACE DE LA APP (implementación de Apps Script, termina en /exec)
@@ -53,7 +53,7 @@
 
 <!-- Cargando -->
 <div id="cargando" class="capa oculto"><div class="caja">
-  <img src="icons/icon-192.png" alt="">
+  <img src="iconos-app-hogar/icons/icon-192.png" alt="">
   <h1>App Hogar</h1>
   <p id="cargando-txt">Abriendo…</p>
   <div class="giro"></div>
@@ -61,7 +61,7 @@
 
 <!-- No cargó dentro del marco -->
 <div id="fallo" class="capa oculto"><div class="caja">
-  <img src="icons/icon-192.png" alt="">
+  <img src="iconos-app-hogar/icons/icon-192.png" alt="">
   <h1>Abrir App Hogar</h1>
   <p>No se pudo abrir dentro de la app. Pasa la primera vez en iPhone/iPad o cuando falta iniciar sesión en Google.</p>
   <button class="btn" id="b-directo">Abrir App Hogar</button>
@@ -70,7 +70,7 @@
 
 <!-- Primera vez: falta el enlace -->
 <div id="config" class="capa oculto"><div class="caja">
-  <img src="icons/icon-192.png" alt="">
+  <img src="iconos-app-hogar/icons/icon-192.png" alt="">
   <h1>App Hogar</h1>
   <p>Pega el enlace de la app (el de Configuración › Acceso, termina en <b>/exec</b>).</p>
   <input id="url" type="url" inputmode="url" autocomplete="off" placeholder="Enlace de la app">
@@ -80,7 +80,7 @@
 
 <!-- Sin conexión -->
 <div id="offline" class="capa oculto"><div class="caja">
-  <img src="icons/icon-192.png" alt="">
+  <img src="iconos-app-hogar/icons/icon-192.png" alt="">
   <h1>Sin conexión</h1>
   <p>App Hogar necesita internet. Revisa la conexión y vuelve a intentar.</p>
   <button class="btn" onclick="location.reload()">Reintentar</button>
@@ -88,7 +88,7 @@
 
 <!-- Aviso para instalar (solo en el navegador) -->
 <div id="instalar" class="oculto">
-  <img src="icons/icon-192.png" alt="">
+  <img src="iconos-app-hogar/icons/icon-192.png" alt="">
   <div class="t"><b>Instala App Hogar</b><span id="instalar-txt"></span></div>
   <button id="b-instalar" class="oculto">Instalar</button>
   <button class="x" id="b-cerrar" aria-label="Cerrar">✕</button>

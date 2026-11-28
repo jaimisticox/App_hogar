@@ -1,7 +1,7 @@
 /* App Hogar · modo sin conexión de la página instalable.
    Solo guarda esta cáscara (página, íconos y manifiesto). Los datos siempre vienen de Apps Script. */
-var CACHE = 'apphogar-pwa-v1';
-var ARCHIVOS = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png', './icons/favicon.png'];
+var CACHE = 'apphogar-pwa-v2';
+var ARCHIVOS = ['./', './index.html', './manifest.webmanifest', './iconos-app-hogar/icons/icon-192.png', './iconos-app-hogar/icons/icon-512.png', './iconos-app-hogar/icons/apple-touch-icon.png', './iconos-app-hogar/icons/favicon.png'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(ARCHIVOS); }).then(function () { return self.skipWaiting(); }));
